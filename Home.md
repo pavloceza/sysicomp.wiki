@@ -5,10 +5,11 @@ O objetivo desta Wiki é manter o andamento do projeto e a execução de suas at
 Use a navegação do menu ao lado para selecionar o Sprint desejado.
 
 ### Regras do Trello
-1. As atividades devem possuir IDs referenciado-as e na descrição delas devem conter a estória explicativa. Por exemplo: [Sprint X #Y] Atividade Z;  
-1. Na lista de impedimentos, os cartões que fazem referencia à atividades devem possuir o ID referente àquela atividade, fora este caso, o cartão deve fazer referencia ao Sprint que ele pertence;  
-1. No Product BackLog, o cartão informando o início de um Sprint deve possuir suas estórias na descrição;
-1. Atualizar o andamento das atividades no cartão, cujo você está responsável, informando a data.
+1. As atividades devem possuir IDs referenciado-as e na descrição delas devem conter a estória explicativa. Da seguinte forma: 
+* Atividade (desenvolvimento ou diversos): "[Sprint X #A01] Atividade 01"; 
+* Impedimento: "[Sprint X #I01] Impedimento 01"; 
+2. No Product BackLog, o cartão informando o início de um Sprint deve possuir suas estórias na descrição;
+2. Atualizar o andamento das atividades no cartão, cujo você está responsável, informando a data.
 
 ### Product BackLog
 * Migrar a funcionalidade "Pesquisar por alunos egressos";
