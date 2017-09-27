@@ -2,7 +2,23 @@
 
 * Scrum master: Marcos Hiroshi
 * Desenvolvedores: Thiego Barros e José Carlos R.
-* Testador: Paulo Cesar Q.
+* Testador: Paulo Cezar Q.
 
 ## Planning 25/09
-* **Sprint Backlog**: Corrigir a funcionalidade "Pesquisar por alunos egressos", migrar a funcionalidade "Visualizar a lista de docentes" e migrar e corrigir "Acessar perfil de docente".
+* **Sprint Backlog**: Corrigir a funcionalidade "Pesquisar por alunos egressos", migrar a funcionalidade "Visualizar a lista de docentes" e migrar e corrigir "Acessar perfil do docente".
+* **Alterações das estórias**: Por recomendação do professor Awdren, foi dividido em partes a funcionalidade "Acessar perfil do docente" e enviado para PO (professor Bruno) com pesos definidos de acordo com a class meeting 26/09.
+
+## Class meeting 26/09
+**O que foi feito até hoje?**
+* José Carlos (dev): Configurando o ambiente.
+* Thiego Barros (dev) e Paulo Cezar (tester) : Corrigindo a funcionalidade "[Sprint 2 #A01] Pesquisar por alunos egressos".
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* José Carlos (dev): Terminar de configurar o ambiente; Desenvolver funcionalidade "[Sprint 2 #A02] Visualizar a lista de docentes".
+* Thiego Barros (dev): Solucionar a funcionalidade "[Sprint 2 #A01] Pesquisar por alunos egressos"; Desenvolver funcionalidade "[Sprint 2 #A02] Visualizar a lista de docentes".
+* Paulo Cezar (tester): Realizar teste exploratório no sistema; Elaborar casos de teste.
+
+**Foi encontrado algum impedimento?**
+* José Carlos (dev): Falta de conhecimento sobre a totalidade do sistema; Desenvolvimento somente em casa.
+* Thiego Barros (dev): Necessita do aval do professor David para a correção da funcionalidade "[Sprint 2 #01] Pesquisar por alunos egressos".
+* Paulo Cezar (tester): Necessita do desenvolvimento completo das funcionalidades "[Sprint 2 #A01] Pesquisar por alunos egressos" e "[Sprint 2 #A02] Visualizar a lista de docentes" para realização dos testes.
