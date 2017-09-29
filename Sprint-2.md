@@ -22,3 +22,17 @@
 * José Carlos (dev): Falta de conhecimento sobre a totalidade do sistema; Desenvolvimento somente em casa.
 * Thiego Barros (dev): Necessita do aval do professor David para a correção da funcionalidade "[Sprint 2 #01] Pesquisar por alunos egressos".
 * Paulo Cezar (tester): Necessita do desenvolvimento completo das funcionalidades "[Sprint 2 #A01] Pesquisar por alunos egressos" e "[Sprint 2 #A02] Visualizar a lista de docentes" para realização dos testes.
+
+## Class meeting 28/09
+**O que foi feito até hoje?**
+* José Carlos (dev): Configurou o ambiente.
+* Thiego Barros (dev): Visualizando a arquitetura do sistema para desenvolvimento da funcionalidade "[Sprint 2 #A02] Visualizar a lista de docentes".
+* Paulo Cezar (tester) : Realizando teste exploratório no sistema.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* José Carlos (dev): Desenvolver funcionalidade "[Sprint 2 #A02] Visualizar a lista de docentes".
+* Thiego Barros (dev): Desenvolver funcionalidade "[Sprint 2 #A02] Visualizar a lista de docentes".
+* Paulo Cezar (tester): Elaborar casos de teste.
+
+**Foi encontrado algum impedimento?**
+* Thiego Barros (dev): contratempo em relação a outras matérias e trabalho.
