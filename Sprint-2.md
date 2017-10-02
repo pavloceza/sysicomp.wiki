@@ -36,3 +36,16 @@
 
 **Foi encontrado algum impedimento?**
 * Thiego Barros (dev): contratempo em relação a outras matérias e trabalho.
+
+## Class meeting 01/10
+**O que foi feito até hoje?**
+* José Carlos (dev): 
+* Thiego Barros (dev): 
+* Paulo Cezar (tester) : 
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* José Carlos (dev): 
+* Thiego Barros (dev): 
+* Paulo Cezar (tester): 
+
+**Foi encontrado algum impedimento?**
