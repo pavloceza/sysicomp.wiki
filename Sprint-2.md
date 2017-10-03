@@ -39,13 +39,14 @@
 
 ## Class meeting 01/10
 **O que foi feito até hoje?**
-* José Carlos (dev): 
-* Thiego Barros (dev): 
-* Paulo Cezar (tester) : 
+* José Carlos (dev): terminou a funcionalidade "[Sprint #A02] Visualizar lista de docentes".
+* Thiego Barros (dev): solucionou a funcionalidade "[Sprint 2 #A01] Pesquisar por alunos".
+* Paulo Cezar (tester) : testou funcionalidade "[Sprint 2 #A01] Pesquisar por alunos".
 
 **O que pretende-se fazer a partir de hoje até a próxima reunião?**
-* José Carlos (dev): 
-* Thiego Barros (dev): 
-* Paulo Cezar (tester): 
+* José Carlos e Thiego Barros (devs): desenvolver funcionalidade "[Sprint #A03] Início do perfil do docente" e elaborar a arquitetura da mesma. 
+* Paulo Cezar (tester): elaborar os casos de teste.
 
 **Foi encontrado algum impedimento?**
+* José Carlos (dev): Antigo sistema usa banco de dados inacessível e uma das colunas da funcionalidade "[Sprint #A02] Visualizar lista de docentes" não aparece.
+
