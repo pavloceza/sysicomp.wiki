@@ -50,4 +50,6 @@
 **Foi encontrado algum impedimento?**
 * José Carlos (dev): Antigo sistema usa banco de dados inacessível e uma das colunas da funcionalidade "[Sprint #A02] Visualizar lista de docentes" não aparece.
 
-[[(https://uploaddeimagens.com.br/imagens/burndownchart-png)]]
+Burndown Chart até 01/10 
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/bSLY0b/Burndownchart.png" alt="Burndownchart" border="0"></a>
