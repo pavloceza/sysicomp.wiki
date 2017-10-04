@@ -53,3 +53,17 @@
 Burndown Chart até 01/10 
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/bSLY0b/Burndownchart.png" alt="Burndownchart" border="0"></a>
+
+## Class meeting 03/10
+**O que foi feito até hoje?**
+* José Carlos (dev): terminou a funcionalidade "[Sprint 2 #A03] Início do perfil do docente"  e terminou o esqueleto das funcionalidades restantes.
+* Thiego Barros (dev): desenvolvendo a funcionalidade "[Sprint 2 #A04] Publicações do perfil do docente".
+* Paulo Cezar (tester) : elaborou os casos de teste.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* José Carlos (dev): desenvolver as funcionalidades "[Sprint 2 #A05] Projetos de pesquisa do perfil do docente" e "[Sprint 2 #A07] Prêmios do perfil do docente".
+* Thiego Barros (dev): desenvolvendo a funcionalidade "[Sprint 2 #A04] Publicações do perfil do docente".
+* Paulo Cezar (tester): testar funcionalidades "[Sprint 2 #A04] Publicações do perfil do docente", "[Sprint 2 #A05] Projetos de pesquisa do perfil do docente" e "[Sprint 2 #A07] Prêmios do perfil do docente".
+
+**Foi encontrado algum impedimento?**
+Não foi encontrado nenhum impedimento.
