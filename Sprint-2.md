@@ -7,6 +7,7 @@
 ## Planning 25/09
 * **Sprint Backlog**: Corrigir a funcionalidade "Pesquisar por alunos egressos", migrar a funcionalidade "Visualizar a lista de docentes" e migrar e corrigir "Acessar perfil do docente".
 * **Alterações das estórias**: Por recomendação do professor Awdren, foi dividido em partes a funcionalidade "Acessar perfil do docente" e enviado para PO (professor Bruno) com pesos definidos de acordo com a class meeting 26/09.
+* **Observações**: Burndown Chart atualizado para modelo mais realista.
 
 ## Class meeting 26/09
 **O que foi feito até hoje?**
@@ -52,7 +53,7 @@
 
 Burndown Chart até 01/10 
 
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/bSLY0b/Burndownchart.png" alt="Burndownchart" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/mnrRow/Resolver.png" alt="Resolver" border="0"></a>
 
 ## Class meeting 03/10
 **O que foi feito até hoje?**
@@ -67,3 +68,7 @@ Burndown Chart até 01/10
 
 **Foi encontrado algum impedimento?**
 Não foi encontrado nenhum impedimento.
+
+Burndown Chart até 03/10
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/d6D0Fb/Resolver_2.png" alt="Resolver_2" border="0"></a>
