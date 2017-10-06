@@ -7,7 +7,8 @@
 ## Planning 25/09
 * **Sprint Backlog**: Corrigir a funcionalidade "Pesquisar por alunos egressos", migrar a funcionalidade "Visualizar a lista de docentes" e migrar e corrigir "Acessar perfil do docente".
 * **Alterações das estórias**: Por recomendação do professor Awdren, foi dividido em partes a funcionalidade "Acessar perfil do docente" e enviado para PO (professor Bruno) com pesos definidos de acordo com a class meeting 26/09.
-* **Observações**: Burndown Chart atualizado para modelo mais realista.
+* **Observações (1)**: Burndown Chart atualizado para modelo mais realista.
+* **Observações (2)**: A pedido do professor Awdren, foi pedido refactor do código-fonte, que é um processo de padronização do código e dos comentários, principalmente na língua que está sendo escrita. A preferência da língua é o inglês.
 
 ## Class meeting 26/09
 **O que foi feito até hoje?**
@@ -72,3 +73,21 @@ Não foi encontrado nenhum impedimento.
 Burndown Chart até 03/10
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/d6D0Fb/Resolver_2.png" alt="Resolver_2" border="0"></a>
+
+## Class meeting 05/10
+**O que foi feito até hoje?**
+* José Carlos (dev): terminou as funcionalidades "[Sprint 2 #A05] Projetos de pesquisa do perfil do docente" e "[Sprint 2 #A07] Prêmios do perfil do docente".
+* Thiego Barros (dev): desenvolvendo a funcionalidade "[Sprint 2 #A04] Publicações do perfil do docente" e os três quesitos (graduação, mestrado e doutorado) da funcionalidade "[Sprint 2 #A06] Orientações do perfil docente" que está faltando banco de dados para os painéis e gráficos.
+* Paulo Cezar (tester) : encontrou issues na funcionalidade "[Sprint 2 #A01] Pesquisar por alunos egressos".
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* José Carlos (dev): melhorar as funcionalidades já desenvolvidas e fazer refactor do código.
+* Thiego Barros (dev): desenvolver as funcionalidades "[Sprint 2 #A04] Publicações do perfil do docente" e "[Sprint 2 #A06] Orientações do perfil docente".
+* Paulo Cezar (tester): testar funcionalidades "[Sprint 2 #A04] Publicações do perfil do docente", "[Sprint 2 #A05] Projetos de pesquisa do perfil do docente" e "[Sprint 2 #A07] Prêmios do perfil do docente" para encontrar mais issus e elaborar mais um caso de teste.
+
+**Foi encontrado algum impedimento?**
+Não foi encontrado nenhum impedimento.
+
+Burndown Chart até 05/10
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/dq7kYw/Resolver_3.png" alt="Resolver_3" border="0"></a>
