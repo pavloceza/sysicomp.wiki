@@ -91,3 +91,37 @@ Não foi encontrado nenhum impedimento.
 Burndown Chart até 05/10
 
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/dq7kYw/Resolver_3.png" alt="Resolver_3" border="0"></a>
+
+## Release
+
+A estória 1 foi implementada, migrada e corrigida com sucesso, visto que no Sprint 1 esse estória estava incompleta e foi definida no planning 25/09 que seria corrigido e migrado corretamente neste Sprint 2. Todos os bugs do Sprint 1 foram corrigidos.
+[Estória #01] Eu, como usuário, desejo pesquisar os alunos egressos da graduação e pós-graduação (corrigir a funcionalidade). Peso: 5.
+
+A estória 2 foi implementada e migrada com sucesso. A correção do banco de dados terá continuidade na Sprint 3, que será discuta no próximo Planning e com uma reunião com nosso PO/cliente professor David por conta de uma informação que é de acesso da formação do docente, que se encontra desatualizada e é inacessível no banco de dados, que foi solucionada com informação do site, porém, desatualizada.
+[Estória #02] Eu, como usuário, desejo visualizar a lista de docentes (migrar funcionalidade). Peso: 3.
+
+A estória 3 foi implementada. migrada e corrigida com sucesso. Assim como na estória anterior, haverá a correção do banco de dados, porém todas as funcionalidades estão implementadas e foram corrigidas até gráficos e informações dessa estória.
+[Estória #03] Eu, como usuário, desejo acessar o perfil dos docentes (migrar e corrigir a funcionalidade). Peso: 20.
+
+* [Estória #3.1] Eu, como usuário, desejo acessar a página de inicio do perfil do docente. Peso: 3.
+* [Estória #3.2] Eu, como usuário, desejo visualizar as publicações do docente. Peso: 5.
+* [Estória #3.3] Eu, como usuário, desejo visualizar os projetos de pesquisa do docente. Peso: 3.
+* [Estória #3.4] Eu, como usuário, desejo visualizar as orientações em andamento e concluídas dos alunos da graduação, mestrado e doutorado. Peso: 8.
+* [Estória #3.5] Eu, como usuário, desejo visualizar os prêmios do docente: Peso: 2
+
+Pontuação atingida: 28 de 28 (todas estórias foram entregues, com ajustes a serem combinados no próximo Planning).
+
+Será marcada uma reunião com os PO's para mostrar o funcionamento do sistema,  que foi decidido entre a equipe que de preferência seja na próxima aula (dia 09/10), se ficarem de acordo.
+
+Lista de issues:
+1. Colunas sem label adequados (nome do rótulo da lista de docentes) - aprimoramento - resolvido
+2. Barra principal não muda a cor dos botões após mudança de view (seleção no perfil do docente) - aprimoramento - resolvido
+
+As evidência dos testes do funcionamento do sistema estão no link abaixo.
+
+https://drive.google.com/open?id=0B761w5iXYo1iOC1WalluSVVlRFk
+
+Burndown Chart até 08/10
+
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/dFfSgG/Captura_de_tela_de_2017_10_09_17_54_26.png" alt="Captura_de_tela_de_2017_10_09_17_54_26" border="0"></a>
+
