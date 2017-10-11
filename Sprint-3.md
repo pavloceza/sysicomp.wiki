@@ -26,3 +26,12 @@
 
 **Inserção do Thiago**
 * Thiago veio de outra equipe, para facilitar essa inserção ele irá trabalhar como desenvolvedor e tester, na parte de desenvolvimento ele fará parte das atividades em "Pair Programming", já relacionadas e direcionadas no trello, e também fará casos de testes que serão integrados ao testes produzidos pelo José Carlos.
+
+**Nova Estória**
+* Estória produzida para inserir a coluna de "formação" para a lista de docentes.
+* [Estória #7] Eu, como usuário, desejo visualizar os dados sobre formação na lista de docentes. Peso 1
+
+## Acontecimentos 11/10
+* Reunião com o Professor/Cliente, David Fernandes, gerou a seguinte estória:
+* [Estória #8] Eu, como usuário, desejo pesquisar por professor na lista de docentes. Peso 1
+* Atualização do Email com estórias para este sprint. 
