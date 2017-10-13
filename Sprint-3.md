@@ -54,3 +54,6 @@ a parte da interação do gráfico.
 
 **Foi encontrado algum impedimento?**
 * Nenhum até o momento.
+
+**Burndown Chart**
+![](https://ibb.co/nAYPFb)
