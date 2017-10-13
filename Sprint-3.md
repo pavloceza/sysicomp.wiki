@@ -56,4 +56,4 @@ a parte da interação do gráfico.
 * Nenhum até o momento.
 
 **Burndown Chart**
-![](https://ibb.co/nAYPFb)
+<a href="https://ibb.co/nAYPFb"><img src="https://image.ibb.co/k760ow/chart12_10.png" alt="Resolver" border="0"></a>
