@@ -34,4 +34,23 @@
 ## Acontecimentos 11/10
 * Reunião com o Professor/Cliente, David Fernandes, gerou a seguinte estória:
 * [Estória #8] Eu, como usuário, desejo pesquisar por professor na lista de docentes. Peso 1
-* Atualização do Email com estórias para este sprint. 
+* Atualização do Email com estórias para este sprint.
+
+## Daily meeting 12/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev) : Inseriu a coluna de "formação" na lista de docentes e está
+trabalhando na funcionalidade de visualização de publicações. 
+* Paulo Cezar (dev) : Concluiu a funcionalidade de listar projetos.
+* José Carlos (tester): Começou a elaborar os casos de testes da index de publicações, ainda não estão completos.
+* Thiago (tester/dev): Começou a baixar o ubuntu.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev) : Trabalhar em paralelo com Paulo Cezar na funcionalidade
+de visualização de publicações. 
+* Paulo Cezar (dev) : Trabalhar na funcionalidade de visualização de publicações e começar
+a parte da interação do gráfico.
+* José Carlos (tester): Completar os casos de testes de publicações.
+* Thiago (tester/dev): Terminar de baixar o ubuntu para fazer o dual boot e configurar o ambiente.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
