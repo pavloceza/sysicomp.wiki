@@ -57,3 +57,20 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/nAYPFb"><img src="https://image.ibb.co/k760ow/chart12_10.png" alt="Resolver" border="0"></a>
+
+## Daily meeting 14/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Trabalhando na funcionalidade de visualização de publicações. 
+* Paulo Cezar (dev): Trabalhando em como popular o banco com curriculos Lattes.
+* José Carlos (tester): Ainda elaborando os casos de testes da index de publicações.
+* Thiago (tester/dev): Terminou de baixar a iso, colocou no pen drive.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Trabalhar na funcionalidade de visualização e visualizar as listas de publicações. 
+* Paulo Cezar (dev): Finalizar funcionalidade de inserir curriculos Lattes.
+* José Carlos (tester): Completar os casos de testes de publicações.
+* Thiago (tester/dev): Terminar o dual boot e configurar o ambiente.
+
+**Foi encontrado algum impedimento?**
+* Marcos Hiroshi (dev): Falta de conhecimento do sistema(código).
+* Thiago (tester/dev): Ele falou no daily meeting por áudio(está gravado) "Bateu a preguiça".
