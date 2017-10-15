@@ -74,3 +74,6 @@ a parte da interação do gráfico.
 **Foi encontrado algum impedimento?**
 * Marcos Hiroshi (dev): Falta de conhecimento do sistema(código).
 * Thiago (tester/dev): Ele falou no daily meeting por áudio(está gravado) "Bateu a preguiça".
+
+**Burndown Chart**
+<a href="https://ibb.co/bxxXmG"><img src="https://image.ibb.co/nk6Q6G/chart14_10.png" alt="Resolver" border="0"></a>
