@@ -10,14 +10,14 @@
 
 ## Class meeting 10/10
 **O que foi feito até hoje?**
-* Marcos Hiroshi (dev) : Estudando estruturas para aplicar nos gráficos de publicações. [Sprint 3 #A01] 
-* Paulo Cezar (dev) : Estudando estratégias de como popular o banco com os curriculos Lattes. [Sprint 3 #A06]
+* Marcos Hiroshi (dev): Estudando estruturas para aplicar nos gráficos de publicações. [Sprint 3 #A01] 
+* Paulo Cezar (dev): Estudando estratégias de como popular o banco com os curriculos Lattes. [Sprint 3 #A06]
 * José Carlos (tester): Não fez nada referente ao Sprint 3.
 * Thiago (tester/dev): Entrou hoje na equipe.
 
 **O que pretende-se fazer a partir de hoje até a próxima reunião?**
-* Marcos Hiroshi (dev) : Entregar funcionalidade de exibição do gráfico de publicações. [Sprint 3 #A01] 
-* Paulo Cezar (dev) : Entregar funcionalidade de exibição de lista de projetos. [Sprint 3 #A04]
+* Marcos Hiroshi (dev): Entregar funcionalidade de exibição do gráfico de publicações. [Sprint 3 #A01] 
+* Paulo Cezar (dev): Entregar funcionalidade de exibição de lista de projetos. [Sprint 3 #A04]
 * José Carlos (tester): Elaborar os casos de teste relacionados ao gráficos de publicações.
 * Thiago (tester/dev): Configurar o ambiente e elaborar os casos de teste relacionados ao gráficos de publicações.
 
@@ -38,16 +38,16 @@
 
 ## Daily meeting 12/10
 **O que foi feito até hoje?**
-* Marcos Hiroshi (dev) : Inseriu a coluna de "formação" na lista de docentes e está
+* Marcos Hiroshi (dev): Inseriu a coluna de "formação" na lista de docentes e está
 trabalhando na funcionalidade de visualização de publicações. 
-* Paulo Cezar (dev) : Concluiu a funcionalidade de listar projetos.
+* Paulo Cezar (dev): Concluiu a funcionalidade de listar projetos.
 * José Carlos (tester): Começou a elaborar os casos de testes da index de publicações, ainda não estão completos.
 * Thiago (tester/dev): Começou a baixar o ubuntu.
 
 **O que pretende-se fazer a partir de hoje até a próxima reunião?**
-* Marcos Hiroshi (dev) : Trabalhar em paralelo com Paulo Cezar na funcionalidade
+* Marcos Hiroshi (dev): Trabalhar em paralelo com Paulo Cezar na funcionalidade
 de visualização de publicações. 
-* Paulo Cezar (dev) : Trabalhar na funcionalidade de visualização de publicações e começar
+* Paulo Cezar (dev): Trabalhar na funcionalidade de visualização de publicações e começar
 a parte da interação do gráfico.
 * José Carlos (tester): Completar os casos de testes de publicações.
 * Thiago (tester/dev): Terminar de baixar o ubuntu para fazer o dual boot e configurar o ambiente.
@@ -66,14 +66,14 @@ a parte da interação do gráfico.
 * Thiago (tester/dev): Terminou de baixar a iso, colocou no pen drive.
 
 **O que pretende-se fazer a partir de hoje até a próxima reunião?**
-* Marcos Hiroshi (dev): Trabalhar na funcionalidade de visualização e visualizar as listas de publicações. 
+* Marcos Hiroshi (dev): Trabalhar na funcionalidade de visualização de publicações e visualizar as listas de publicações. 
 * Paulo Cezar (dev): Finalizar funcionalidade de inserir curriculos Lattes.
 * José Carlos (tester): Completar os casos de testes de publicações.
 * Thiago (tester/dev): Terminar o dual boot e configurar o ambiente.
 
 **Foi encontrado algum impedimento?**
 * Marcos Hiroshi (dev): Falta de conhecimento do sistema(código).
-* Thiago (tester/dev): Ele falou no daily meeting por áudio(está gravado) "Bateu a preguiça".
+* Thiago (tester/dev): Segundo ele mesmo no áudio mandado no daily meeting "Ontem espirrei muito e hoje bateu a preguiça".
 
 **Burndown Chart**
 <a href="https://ibb.co/bxxXmG"><img src="https://image.ibb.co/nk6Q6G/chart14_10.png" alt="Resolver" border="0"></a>
