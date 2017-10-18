@@ -77,3 +77,21 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/bxxXmG"><img src="https://image.ibb.co/nk6Q6G/chart14_10.png" alt="Resolver" border="0"></a>
+
+## Class meeting 17/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Colocou o layout na parte de publicações e fez uma estrutura do gráfico. 
+* Paulo Cezar (dev): Corrigiu as issues, e terminou a funcionalidade de interação com projetos.
+* José Carlos (tester): Reportou issues no github, através de testes exploratórios.
+* Thiago (tester/dev): Nada.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Trabalhar em conjunto com Paulo Cezar para terminar as funcionalidades relacionadas a publicações. 
+* Paulo Cezar (dev): Trabalhar em conjunto com Marcos Hiroshi para terminar as funcionalidades relacionadas a publicações.
+* José Carlos (tester): Terminar todos os casos de testes.
+* Thiago (tester/dev): Terminar o dual boot e configurar o ambiente (até as 12hrs do dia 18/10) e iniciar as execuções de testes.
+
+**Foi encontrado algum impedimento?**
+* Thiago (tester/dev): Falta de conhecimento de como realizar o dual boot.
+
+**Burndown Chart**
