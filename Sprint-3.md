@@ -95,3 +95,4 @@ a parte da interação do gráfico.
 * Thiago (tester/dev): Falta de conhecimento de como realizar o dual boot.
 
 **Burndown Chart**
+<a href="https://ibb.co/eGtu36"><img src="https://image.ibb.co/dr0JVm/chart17_10.png" alt="Resolver" border="0"></a>
