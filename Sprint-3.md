@@ -100,7 +100,7 @@ a parte da interação do gráfico.
 ## Class meeting 19/10
 **O que foi feito até hoje?**
 * Marcos Hiroshi (dev): Terminou a funcionalidade de filtro de pesquisa na lista de Docentes. 
-* Paulo Cezar (dev): Terminou duas funcionalidades referentes a publicações, visualizar gráfico e interagir com gŕafico.
+* Paulo Cezar (dev): Terminou duas funcionalidades referentes a publicações, visualizar gráfico e interagir com gráfico.
 * José Carlos (tester): Terminou todos os casos de testes.
 
 **O que pretende-se fazer a partir de hoje até a próxima reunião?**
