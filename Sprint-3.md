@@ -96,3 +96,17 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/eGtu36"><img src="https://image.ibb.co/dr0JVm/chart17_10.png" alt="Resolver" border="0"></a>
+
+## Class meeting 19/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Terminou a funcionalidade de filtro de pesquisa na lista de Docentes. 
+* Paulo Cezar (dev): Terminou duas funcionalidades referentes a publicações, visualizar gráfico e interagir com gŕafico.
+* José Carlos (tester): Terminou todos os casos de testes.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Preencher com dados o campo de formação da lista de Docentes. 
+* Paulo Cezar (dev): Terminar a funcionalidade de visualizar lista de publicações.
+* José Carlos (tester): Realizar testes nas funcionalidades já feitas.
+
+**Foi encontrado algum impedimento?**
+* Nenhum.
