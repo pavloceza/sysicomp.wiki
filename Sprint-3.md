@@ -111,5 +111,8 @@ a parte da interação do gráfico.
 **Foi encontrado algum impedimento?**
 * Nenhum.
 
+**Caso Thiago**
+* Não houve resposta.
+
 **Burndown Chart**
 <a href="https://ibb.co/he8nbR"><img src="https://image.ibb.co/mHuSbR/chart19_10.png" alt="Resolver" border="0"></a>
