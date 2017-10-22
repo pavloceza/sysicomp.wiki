@@ -117,7 +117,7 @@ a parte da interação do gráfico.
 **Burndown Chart**
 <a href="https://ibb.co/he8nbR"><img src="https://image.ibb.co/mHuSbR/chart19_10.png" alt="Resolver" border="0"></a>
 
-## Class meeting 21/10
+## Daily meeting 21/10
 **O que foi feito até hoje?**
 * Marcos Hiroshi (dev): Trabalhando na funcionalidade de visualizar lista de publicações. 
 * Paulo Cezar (dev): Trabalhando na funcionalidade de visualizar lista de publicações.
