@@ -116,3 +116,17 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/he8nbR"><img src="https://image.ibb.co/mHuSbR/chart19_10.png" alt="Resolver" border="0"></a>
+
+## Class meeting 21/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Trabalhando na funcionalidade de visualizar lista de publicações. 
+* Paulo Cezar (dev): Trabalhando na funcionalidade de visualizar lista de publicações.
+* José Carlos (tester): Esperando a funcionalidade ser pronta para testar.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Terminar a funcionalidade de visualizar lista de publicações com Paulo Cezar. 
+* Paulo Cezar (dev): Terminar a funcionalidade de visualizar lista de publicações com Marcos Hiroshi.
+* José Carlos (tester): Realizar testes na funcionalidade que estar sendo feita.
+
+**Foi encontrado algum impedimento?**
+* Nenhum
