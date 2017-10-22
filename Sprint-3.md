@@ -130,3 +130,6 @@ a parte da interação do gráfico.
 
 **Foi encontrado algum impedimento?**
 * Nenhum
+
+**Burndown Chart**
+<a href="https://ibb.co/mafmMR"><img src="https://image.ibb.co/iGmRMR/chart21_10.png" alt="Resolver" border="0"></a>
