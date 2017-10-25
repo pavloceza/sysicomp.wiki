@@ -129,7 +129,21 @@ a parte da interação do gráfico.
 * José Carlos (tester): Realizar testes na funcionalidade que estar sendo feita.
 
 **Foi encontrado algum impedimento?**
-* Nenhum
+* Nenhum.
 
 **Burndown Chart**
 <a href="https://ibb.co/mafmMR"><img src="https://image.ibb.co/iGmRMR/chart21_10.png" alt="Resolver" border="0"></a>
+
+## Daily meeting 24/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Trabalhando na funcionalidade de visualizar lista de publicações. 
+* Paulo Cezar (dev): Trabalhando na funcionalidade de visualizar lista de publicações.
+* José Carlos (tester): Esperando a funcionalidade ser pronta para testar.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Terminar a funcionalidade de visualizar lista de publicações com Paulo Cezar. 
+* Paulo Cezar (dev): Terminar a funcionalidade de visualizar lista de publicações com Marcos Hiroshi.
+* José Carlos (tester): Realizar testes na funcionalidade que estar sendo feita.
+
+**Foi encontrado algum impedimento?**
+* Nenhum.
