@@ -147,3 +147,17 @@ a parte da interação do gráfico.
 
 **Foi encontrado algum impedimento?**
 * Nenhum.
+
+## Daily meeting 26/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Finalizando a funcionalidade de visualizar lista de publicações. 
+* Paulo Cezar (dev): Finalizando a funcionalidade de visualizar lista de publicações e trabalhando na funcionalidade de inserção do curriculo lattes.
+* José Carlos (tester): Esperando a funcionalidade ser pronta para testar.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Terminar a funcionalidade de visualizar lista de publicações com Paulo Cezar. 
+* Paulo Cezar (dev): Terminar as funcionalidades de visualizar lista de publicações com Marcos Hiroshi e inserção de curriculo lattes.
+* José Carlos (tester): Realizar testes na funcionalidade que estão sendo feita.
+
+**Foi encontrado algum impedimento?**
+* Nenhum.
