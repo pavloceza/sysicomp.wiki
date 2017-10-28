@@ -148,6 +148,9 @@ a parte da interação do gráfico.
 **Foi encontrado algum impedimento?**
 * Nenhum.
 
+**Burndown Chart**
+<a href="https://ibb.co/hYcRd6"><img src="https://image.ibb.co/bEXEWR/chart24_10.png" alt="Resolver" border="0"></a>
+
 ## Daily meeting 26/10
 **O que foi feito até hoje?**
 * Marcos Hiroshi (dev): Finalizando a funcionalidade de visualizar lista de publicações. 
@@ -161,3 +164,6 @@ a parte da interação do gráfico.
 
 **Foi encontrado algum impedimento?**
 * Nenhum.
+
+**Burndown Chart**
+<a href="https://ibb.co/fUttQm"><img src="https://image.ibb.co/dJhWBR/chart26_10.png" alt="Resolver" border="0"></a>
