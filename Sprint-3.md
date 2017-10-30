@@ -167,3 +167,17 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/fUttQm"><img src="https://image.ibb.co/dJhWBR/chart26_10.png" alt="Resolver" border="0"></a>
+
+## Daily meeting 28/10
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Finalizou a funcionalidade de visualizar lista de publicações e trabalhando na funcionalidade de inserção do curriculo lattes. 
+* Paulo Cezar (dev): Finalizou a funcionalidade de visualizar lista de publicações e trabalhando na funcionalidade de inserção do curriculo lattes.
+* José Carlos (tester): Testou as funcionalidades implementadas e gerou issues.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Terminar a funcionalidade de inserção do curriculo Lattes com Paulo Cezar. 
+* Paulo Cezar (dev): Terminar as funcionalidades de inserção do curriculo Lattes com Marcos Hiroshi.
+* José Carlos (tester): Realizar testes na funcionalidade que estão sendo feita.
+
+**Foi encontrado algum impedimento?**
+* Os desenvolvedores estão com dificuldades na implementação da funcionalidade de inserção de curriculo Lattes no back-end.
