@@ -181,3 +181,6 @@ a parte da interação do gráfico.
 
 **Foi encontrado algum impedimento?**
 * Os desenvolvedores estão com dificuldades na implementação da funcionalidade de inserção de curriculo Lattes no back-end.
+
+**Burndown Chart**
+<a href="https://ibb.co/f6eGkw"><img src="https://image.ibb.co/nA2DXb/chart28_10.png" alt="Resolver" border="0"></a>
