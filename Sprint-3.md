@@ -184,3 +184,32 @@ a parte da interação do gráfico.
 
 **Burndown Chart**
 <a href="https://ibb.co/f6eGkw"><img src="https://image.ibb.co/nA2DXb/chart28_10.png" alt="Resolver" border="0"></a>
+
+## Release 29/10
+**Todas as histórias foram migradas com sucesso, com a exceção da estória #6, passamos por dificuldades na implementação desta estória no back-end. Usaremos o Sprint 4 para implementa-la no sistema, muitas informações dependem desta funcionalidade.**
+
+* [Estória #1] Eu, como usuário, desejo visualizar o gráfico de publicações em conferências e periódicos. Peso 3
+* [Estória #2] Eu, como usuário, desejo interagir com o gráfico de publicações em conferências e periódicos. Peso 5
+* [Estória #3] Eu, como usuário, desejo visualizar a lista de publicações referente a um ano. Peso 1
+* [Estória #4] Eu, como usuário, desejo visualizar a lista de projetos ordenada pelo mais atual até o mais antigo em atividade. Peso 1
+* [Estória #5] Eu, como usuário, desejo visualizar os detalhes do projeto situado na lista. Peso 2
+* [Estória #6] Eu, como usuário, desejo visualizar as informações dos Currículos Lattes dos docentes. Peso 8
+* [Estória #7] Eu, como usuário, desejo visualizar os dados sobre formação na lista de docentes. Peso 1
+* [Estória #8] Eu, como usuário, desejo pesquisar por professor na lista de docentes. Peso 1
+
+* Pontuação atingida no Sprint 3: 14 de 22.
+
+**Lista de Issues**
+
+* #15 - Configuração do .gitignore - bug - resolvido.
+* #20 - Correção do "scroll automático" das páginas de pesquisa dos alunos egressos - aprimoramento - a fazer.
+* #21 - Falta o link para referenciar o perfil dos docentes na funcionalidade "Listar projetos de pesquisa em andamento" - a fazer.
+* #22 - Falta o campo "fonte(s)" na funcionalidade "Listar projetos de pesquisa em andamento" - aprimoramento - a fazer.
+* #23 - Na funcionalidade "Listar projetos de pesquisa em andamento" existem projetos em falta - bug - fechada(Não especificada).
+* #24 - Corrigir a animação do redirecionamento do menu principal - aprimoramento - fechada(para este Sprint).
+* #25 - Funcionalidade "Acessar perfil do docente" não está responsiva - aprimoramento - fechada(para este Sprint).
+
+* link para as issues: https://github.com/pcqhfilho/sysicomp/issues
+
+**Burndown Chart Final**
+<a href="https://ibb.co/f6eGkw"><img src="https://image.ibb.co/nA2DXb/chart28_10.png" alt="Resolver" border="0"></a>
