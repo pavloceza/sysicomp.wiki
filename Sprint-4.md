@@ -33,7 +33,7 @@
 * Thiego Barros (tester): Pretendo finalizar os testes, gerar outros casos de testes e trabalhar no refactory dos casos de uso.
 
 **Foi encontrado algum impedimento?**
-* O desenvolvedor José Carlos este ausente e impossibilitado de utilizar seu ambiente Linux para desenvolver corretamente, devido a problemas no GRUB do dual-boot.
+* O desenvolvedor José Carlos esteve ausente e impossibilitado de utilizar seu ambiente Linux para desenvolver corretamente, devido a problemas no GRUB do dual-boot.
 
 ## Class meeting 07/11
 **O que foi feito até hoje?**
