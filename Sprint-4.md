@@ -20,3 +20,31 @@
 
 **Foi encontrado algum impedimento?**
 * Nenhum até o momento.
+
+## Class meeting 04/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Estudando estratégias de como popular o banco com os currículos Lattes. [Sprint 4 #A01] 
+* José Carlos (dev): Não esteve presente neste Class meeting.
+* Thiego Barros (tester): Estou finalizando os testes nas ações do gráfico, e também explorando outras funcionalidades para gerar alguma issue.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes" 
+* José Carlos (dev): Não esteve presente neste Class meeting.
+* Thiego Barros (tester): Pretendo finalizar os testes, gerar outros casos de testes e trabalhar no refactory dos casos de uso.
+
+**Foi encontrado algum impedimento?**
+* O desenvolvedor José Carlos este ausente e impossibilitado de utilizar seu ambiente Linux para desenvolver corretamente, devido a problemas no GRUB do dual-boot.
+
+## Class meeting 07/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes. 
+* José Carlos (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes".
+* Thiego Barros (tester): Terminou de testar as funcionalidades do gráfico.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes". 
+* José Carlos (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes".
+* Thiego Barros (tester): Refatorar os casos de teste, e continuar explorando outras funcionalidades para gerar alguma nova issue.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
