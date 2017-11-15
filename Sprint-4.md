@@ -62,3 +62,17 @@
 
 **Foi encontrado algum impedimento?**
 * Nenhum até o momento.
+
+## Class meeting 14/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Permaneceu corrigindo a issue #20. 
+* José Carlos (dev): Permanenceu desenvolvendo na funcionalide "Inserir Curriculo Lattes"
+* Thiego Barros (tester): Realizou os testes de regressão, e esta trabalhando na refatoração dos casos de uso.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Pretende corrigir as issues #20 e #24.
+* José Carlos (dev): Continuar trabalhando em "[Sprint 4 #A01] Migrar a funcionalidade Inserir Curriculo Lattes".
+* Thiego Barros (tester): Entregar as comprovações documentadas dos testes, e gerar as issues dos mesmos.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
