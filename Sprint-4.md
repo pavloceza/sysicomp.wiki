@@ -76,3 +76,31 @@
 
 **Foi encontrado algum impedimento?**
 * Nenhum até o momento.
+
+## Class meeting 16/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Permaneceu corrigindo a issue #24. 
+* José Carlos (dev): Esta desenvolvendo a funcionalide "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Continuou trabalhando na refatoração dos casos de uso.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Pretende corrigir as issues #20 e #24.
+* José Carlos (dev): Continuar trabalhando na funcionalide "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Entregar as comprovações documentadas dos testes, e gerar as issues dos mesmos.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
+
+## Class meeting 21/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Esta corrigindo a issue #20. 
+* José Carlos (dev): Permanece desenvolvendo a funcionalide "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Reexecutou os testes, gerou as comprovacoes dos mesmos, e esta trabalhando na refatoracao dos casos de uso.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Pretende corrigir as issues #31.
+* José Carlos (dev): Continuar trabalhando na funcionalide "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Entregar a refatoracao dos casos de uso.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
