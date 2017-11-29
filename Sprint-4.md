@@ -104,3 +104,32 @@
 
 **Foi encontrado algum impedimento?**
 * Nenhum até o momento.
+
+## Class meeting 23/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Auxilou o dev José Carlos na resolução das issues. 
+* José Carlos (dev): Permanece desenvolvendo a funcionalide "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Esta trabalhando na refatoracao dos casos de uso.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Pretende finalizar as funcionalidades "Inserir Curriculo Lattes".
+* José Carlos (dev): Continuar trabalhando na funcionalide "Inserir Curriculo Lattes"
+* Thiego Barros (tester): Esta trabalhando na refatoracao dos casos de uso.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
+
+
+## Class meeting 28/11
+**O que foi feito até hoje?**
+* Marcos Hiroshi (dev): Finalizou a funcionalidade "Inserir Upload CSV de Alunos" 
+* José Carlos (dev): Finalizou a funcionalidade "Inserir Upload CSV de Alunos"
+* Thiego Barros (tester): Esta trabalhando na refatoracao dos casos de uso.
+
+**O que pretende-se fazer a partir de hoje até a próxima reunião?**
+* Marcos Hiroshi (dev): Pretende finalizar a funcionalidade "Inserir Curriculo Lattes", e finalizar o video.
+* José Carlos (dev): Pretende finalizar a funcionalidade "Inserir Curriculo Lattes" e corrigir os comentarios do codigo-fonte.
+* Thiego Barros (tester): Executar os testes, e finalizar a refatoracao da documentacao.
+
+**Foi encontrado algum impedimento?**
+* Nenhum até o momento.
